@@ -1,0 +1,6 @@
+{
+  "name": "DragPulse",
+  "description": "Tactical floating overlay marker and upward swipe gesture calibration utility for mobile gaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

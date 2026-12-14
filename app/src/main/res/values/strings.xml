@@ -1,0 +1,72 @@
+<resources>
+    <string name="app_name">DragPulse</string>
+    <string name="accessibility_service_label">DragPulse Gesture Helper</string>
+    <string name="accessibility_service_description">Dispatches calibrated upward swipe gestures from your floating target marker when triggered. Only activates when you press the overlay trigger.</string>
+    <string name="overlay_notification_channel_name">Floating Overlay Service</string>
+    <string name="overlay_notification_channel_desc">Keeps the floating target marker and quick calibration controls active over apps.</string>
+    <string name="overlay_notification_title">DragPulse Overlay Active</string>
+    <string name="overlay_notification_text">Target marker is running. Tap to open control panel.</string>
+    <string name="overlay_notification_stop">Stop</string>
+
+    <string name="nav_control">Control</string>
+    <string name="nav_arena">Test Arena</string>
+    <string name="nav_guide">Setup Guide</string>
+
+    <string name="hero_title">TACTICAL OVERLAY</string>
+    <string name="hero_subtitle">Precision floating anchor &amp; upward pull calibrator</string>
+    <string name="status_overlay_active">OVERLAY LIVE</string>
+    <string name="status_overlay_standby">STANDBY</string>
+    <string name="status_perm_overlay_ok">Draw Over Apps: Ready</string>
+    <string name="status_perm_overlay_missing">Draw Over Apps: Needed</string>
+    <string name="status_perm_access_ok">Touch Dispatch: Ready</string>
+    <string name="status_perm_access_preview">Touch Dispatch: Preview Mode</string>
+    <string name="toggle_overlay_label">Floating Target Overlay</string>
+    <string name="toggle_overlay_desc_on">Marker visible on screen. Drag over fire button.</string>
+    <string name="toggle_overlay_desc_off">Enable to float movable marker over any app.</string>
+    <string name="btn_grant_overlay">Grant Overlay Permission</string>
+    <string name="btn_test_pulse">Trigger Test Pull</string>
+
+    <string name="section_presets">SENSITIVITY PRESETS</string>
+    <string name="preset_light">Light</string>
+    <string name="preset_medium">Medium</string>
+    <string name="preset_strong">Strong</string>
+    <string name="preset_custom">Custom</string>
+
+    <string name="section_parameters">PULL PARAMETERS</string>
+    <string name="param_radius">Circle Radius</string>
+    <string name="param_pull_distance">Pull Distance (Vertical Range)</string>
+    <string name="param_pull_duration">Pull Duration (Speed)</string>
+    <string name="param_opacity">Marker Opacity</string>
+
+    <string name="section_trigger_mode">TRIGGER &amp; LOCK MODE</string>
+    <string name="trigger_tap_marker">Tap Marker</string>
+    <string name="trigger_tap_marker_desc">Tap the floating circle to trigger upward swipe from its center.</string>
+    <string name="trigger_floating_pill">Quick Pill + Pass-Through</string>
+    <string name="trigger_floating_pill_desc">Marker lets taps pass to the game; use floating pill to fire pull.</string>
+    <string name="lock_position_label">Lock Marker Position</string>
+    <string name="lock_position_desc">Prevent accidental dragging while positioned over the fire button.</string>
+
+    <string name="arena_title">CALIBRATION SANDBOX</string>
+    <string name="arena_subtitle">Drag the target marker onto the simulated fire button and test your pull curve live.</string>
+    <string name="arena_fire_button">FIRE</string>
+    <string name="arena_trigger_pull">SIMULATE PULL</string>
+    <string name="arena_center_marker">Snap to Fire Btn</string>
+    <string name="arena_telemetry_title">LIVE SWIPE TELEMETRY</string>
+
+    <string name="guide_title">SETUP &amp; ARCHITECTURE</string>
+    <string name="guide_subtitle">Permission checklist, fair-play guidance, and native overlay blueprint.</string>
+    <string name="guide_permissions_header">1. REQUIRED PERMISSIONS</string>
+    <string name="guide_perm_overlay_title">Display Over Other Apps</string>
+    <string name="guide_perm_overlay_body">Allows DragPulse to render the movable circular target marker and collapsible mini-menu above your game HUD using WindowManager.</string>
+    <string name="guide_perm_access_title">Accessibility Gesture Dispatch (Optional for Visual Mode)</string>
+    <string name="guide_perm_access_body">Enables smooth system-wide upward GestureDescription strokes from the anchor coordinate. Without it, the marker runs in safe visual preview mode.</string>
+    <string name="guide_open_settings">Open Settings</string>
+    <string name="guide_granted">Granted</string>
+
+    <string name="guide_safety_header">2. SAFE USAGE &amp; FAIR PLAY NOTES</string>
+    <string name="guide_safety_note_1">• No Memory Tampering: DragPulse operates strictly as an external UI overlay and accessibility gesture helper—it never reads or modifies game files or memory.</string>
+    <string name="guide_safety_note_2">• Training Calibration First: Always tune pull distance, radius, and duration in the Test Arena or offline training grounds before live matches.</string>
+    <string name="guide_safety_note_3">• Respect Game Policies: Competitive multiplayer titles may restrict automated touch macros. Check each game\'s Terms of Service before enabling gesture dispatch.</string>
+
+    <string name="guide_arch_header">3. APP ARCHITECTURE &amp; CODE STRUCTURE</string>
+</resources>
