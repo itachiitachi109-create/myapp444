@@ -122,3 +122,4 @@ class OverlayMarkerView(
     labelPaint.color = Color.argb((alphaByte * 0.9f).roundToInt(), 0, 229, 255)
             canvas.drawText("${config.pullDistancePx.roundToInt()}px", cx, previewTopY - 12f * density, labelPaint)
     }
+}
